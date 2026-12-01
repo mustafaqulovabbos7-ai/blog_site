@@ -39,5 +39,5 @@ class Post(models.Model):
 
 
 
-posts = Post.objects.filter(status='published')
-p_posts = Post.published.all()
+# posts = Post.objects.filter(status='published')
+# p_posts = Post.published.all()
