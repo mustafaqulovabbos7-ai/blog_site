@@ -1,0 +1,217 @@
+/* Umumiy sozlamalar */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+    background-color: #f4f6f9;
+    color: #2d3748;
+    line-height: 1.7;
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    gap: 30px;
+}
+
+/* Havolalar */
+a {
+    color: #2563eb;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+/* Asosiy kontent qismi */
+#content {
+    flex: 1 1 680px;
+    background: #ffffff;
+    padding: 35px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+#content h1 {
+    font-size: 2rem;
+    color: #1a202c;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 12px;
+    margin-bottom: 25px;
+}
+
+#content h2 {
+    font-size: 1.5rem;
+    margin-top: 28px;
+    margin-bottom: 8px;
+    color: #1e293b;
+}
+
+#content h2 a {
+    color: #1e293b;
+}
+
+#content h2 a:hover {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+/* Sana va muallif matni */
+p.date {
+    color: #64748b;
+    font-size: 0.9rem;
+    font-style: italic;
+    margin-bottom: 14px;
+}
+
+#content p {
+    margin-bottom: 16px;
+}
+
+/* Yon panel (Sidebar) */
+#sidebar {
+    flex: 1 1 280px;
+    background: #ffffff;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    align-self: flex-start;
+    border-top: 4px solid #2563eb;
+}
+
+#sidebar h2 {
+    font-size: 1.35rem;
+    color: #1e293b;
+    margin-bottom: 12px;
+}
+
+#sidebar p {
+    color: #475569;
+    font-size: 0.95rem;
+}
+
+/* Sahifalash (Pagination) */
+.pagination {
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+.pagination .step-links a {
+    display: inline-block;
+    padding: 6px 14px;
+    margin: 0 5px;
+    background-color: #eff6ff;
+    color: #2563eb;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.pagination .step-links a:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.pagination .current {
+    margin: 0 10px;
+    color: #64748b;
+    font-weight: 500;
+}
+
+/* Formalar (Email ulashish va Kommentariya yozish) */
+form {
+    margin-top: 20px;
+    background: #f8fafc;
+    padding: 22px 25px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+}
+
+form p {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #334155;
+    font-size: 0.92rem;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    background-color: #ffffff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+input[type="submit"],
+button[type="submit"] {
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    padding: 10px 22px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+input[type="submit"]:hover,
+button[type="submit"]:hover {
+    background-color: #1d4ed8;
+}
+
+/* Kommentariyalar (Izohlar ro'yxati) */
+.comment {
+    background: #f8fafc;
+    border-left: 4px solid #2563eb;
+    padding: 15px 20px;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 16px;
+}
+
+.comment:nth-child(even) {
+    background: #f1f5f9;
+}
+
+.comment .info {
+    font-size: 0.88rem;
+    color: #64748b;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Xatolik xabarlari */
+.errorlist {
+    color: #dc2626;
+    list-style: none;
+    font-size: 0.88rem;
+    margin-bottom: 6px;
+}
